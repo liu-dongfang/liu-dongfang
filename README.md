@@ -1,6 +1,6 @@
 # Dongfang Liu
 
-M.S. student at Nanjing Medical University working on controlled LLM workflow prototypes: deterministic orchestration, schema-first agent I/O, trace/replay evals, and risk-aware action boundaries.
+M.S. student at Nanjing Medical University working on controlled LLM workflow prototypes: deterministic orchestration, schema-first agent I/O, event logging, transcript replay, and risk-aware action boundaries.
 
 ## Start Here
 
@@ -10,10 +10,10 @@ Public engineering subset of a structured interviewing research prototype.
 
 - Deterministic flow control for phase, module, and transition logic
 - Schema-backed evidence collection and structured output contracts
-- Trace logging, transcript replay, and compact report reconstruction
+- Event logging, transcript replay, and compact report reconstruction
 - Risk-aware interruption path for safer workflow control
 
-Review first: `server/orchestrator/flow_controller.py`, `packages/schemas/`, `server/services/transcript_importer.py`, `server/services/report_service.py`, `tests/`.
+Review first: `server/orchestrator/flow_controller.py`, `packages/schemas/`, `server/orchestrator/event_bus.py`, `server/services/transcript_importer.py`, `server/services/report_service.py`, `tests/`.
 
 Boundary: public showcase only; synthetic/safe-to-share assets; not a clinical diagnostic tool or medical device.
 
@@ -22,27 +22,27 @@ Boundary: public showcase only; synthetic/safe-to-share assets; not a clinical d
 Voice-agent prototype for structured interviewing.
 
 - VAD-based interruption handling
-- Modular ASR / LLM / TTS backends
-- Dialogue workflow control
-- Inquiry flow plus answer-sufficiency evaluation
+- Modular ASR / LLM / TTS / playback backends
+- Streaming dialogue-state wrapper
+- Lightweight scripted assessment example
 
 Role in portfolio: shows interaction-layer and voice-orchestration work, not a clinical product claim.
 
 ### 3. [flight-deal-finder-showcase](https://github.com/liu-dongfang/flight-deal-finder-showcase)
 
-AI-coded product prototype for flight-deal discovery and decision support.
+Side product prototype for flight-deal discovery and decision support.
 
 - Curated discovery
 - True-cost breakdowns
 - Route tracking
 - Editorial UX for comparison and scanning
 
-Role in portfolio: side evidence for frontend/product prototyping and AI-assisted build execution.
+Role in portfolio: side evidence for frontend/product judgment, prototype delivery, and polished demo completion.
 
 ## Current Focus
 
 - LLM workflow orchestration
-- Trace/replay evals and agent observability
+- Replayable session review and agent observability
 - Schema-first agent I/O
 - Risk-aware action boundaries
 - Inspectable AI application prototypes
